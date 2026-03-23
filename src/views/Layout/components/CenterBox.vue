@@ -3,7 +3,7 @@
 </script>
 
 <template>
-  <div class="center-box">
+<div class="center-box">
   <!-- START按钮 -->
   <div class="start-btn">UNLOCK WORDS</div>
 

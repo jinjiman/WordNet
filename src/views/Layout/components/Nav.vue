@@ -103,14 +103,16 @@
 
 <style>
 .nav{
+  position: absolute;
   color: #eaeaeadf;
   width: 110px;
   height: 732px;
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(0, 0, 0, 0.8);
   border-top-right-radius: 20px;
   border-bottom-right-radius: 20px;
   overflow: hidden;
   transition: 0.5s;
+  z-index: 100;
 }
 
 .nav:hover{
