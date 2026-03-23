@@ -1,0 +1,15 @@
+/* src/styles/fonts.css */
+
+/* 定义自定义字体 */
+@font-face {
+  font-family: 'BitcountFont';
+  /* 你可以给这个字体一个任意的名字 */
+  src: url('@/styles/fonts/BitcountPropDoubleInk-VariableFont_CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* 使用自定义字体 */
+/* body {
+  font-family: 'BitcountFont', sans-serif;
+} */

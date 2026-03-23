@@ -2,7 +2,8 @@
   import CenterBox from '@/views/Layout/components/CenterBox.vue'
   import Nav from '@/views/Layout/components/Nav.vue'
   import { ref } from 'vue'
-
+  import Overlay from '@/views/Layout/components/Overlay.vue'
+  import Logo from '@/views/Layout/components/Logo.vue'
   const showNav = ref(false)
 
   // 打开
@@ -14,6 +15,8 @@
   const closeNav = () => {
     showNav.value = false
   }
+
+
 </script>
 
 <template>
@@ -22,16 +25,12 @@
       @mouseenter="openNav"
       @mouseleave="closeNav">
     </Nav>
-    <transition name="overlay-fade">
-      <div v-if="showNav" class="overlay"></div>
-    </transition>    
+    <Overlay :show="showNav" />
     <div class="header">
-        <div class="logo"></div>
-        {{showNav}}{{showNav}}{{showNav}}{{showNav}}{{showNav}}{{showNav}}{{showNav}}
+      <Logo />
     </div>
     <div class="content">
       <CenterBox/>
-      <!-- <CenterBox/> -->
     </div>
 
   </div>
@@ -57,41 +56,17 @@
   margin-top: 100px;
 }
 
-/* 进入 + 离开 的过渡过程 */
-.overlay-fade-enter-active,
-.overlay-fade-leave-active {
-  transition: all 0.3s ease;
-
-}
-
-/* 初始状态（进入前 / 离开后） */
-.overlay-fade-enter-from,
-.overlay-fade-leave-to {
-  opacity: 0;
-  backdrop-filter: blur(0px);
-  background: rgba(0, 0, 0, 0);
-}
-
-
-.overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 50;
-  backdrop-filter: blur(15px);
-  /* background: rgba(0, 0, 0, 0.3); */
-}
-
 .header{
   position: absolute;
+  display: flex;
+  justify-content: flex-start;  /* 内容从左侧开始 */
   width: 1418px;
   height: 100px;
   margin-left: 110px;
   background: rgba(255, 255, 255, 0.1);
 }
 
-.logo{
-  width: 150px;
-  height: 100px;
-  background-color: #62cb44;
-}
+
+
+
 </style>
